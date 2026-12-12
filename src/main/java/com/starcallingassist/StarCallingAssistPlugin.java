@@ -8,6 +8,7 @@ import com.starcallingassist.modules.chatcommands.ChatCommandModule;
 import com.starcallingassist.modules.crowdsourcing.AnnouncementModule;
 import com.starcallingassist.modules.crowdsourcing.BroadcastModule;
 import com.starcallingassist.modules.logging.ChatLoggerModule;
+import com.starcallingassist.modules.neareststar.NearestStarModule;
 import com.starcallingassist.modules.overlaypanel.OverlayPanelModule;
 import com.starcallingassist.modules.scout.ScoutModule;
 import com.starcallingassist.modules.shortestpath.ShortestPathModule;
@@ -48,6 +49,7 @@ public class StarCallingAssistPlugin extends Plugin
 		CallButtonModule.class,
 		ChatCommandModule.class,
 		ChatLoggerModule.class,
+		NearestStarModule.class,
 		OverlayPanelModule.class,
 		ScoutModule.class,
 		SidePanelModule.class,

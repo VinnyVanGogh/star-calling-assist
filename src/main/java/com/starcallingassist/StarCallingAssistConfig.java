@@ -174,6 +174,19 @@ public interface StarCallingAssistConfig extends Config
 	{
 		return ChatLogLevel.NORMAL;
 	}
+
+	@ConfigItem(
+		keyName = "nearestStarOverlay",
+		name = "Show nearest star overlay",
+		description = "Shows the nearest active star you can mine with your current (boosted) Mining level, using the " +
+			"side-panel filters. Shift-right-click it to hop to the star's world.",
+		position = 2,
+		section = generalSection
+	)
+	default boolean nearestStarOverlay()
+	{
+		return false;
+	}
 	//#endregion
 
 	//#region Side Panel Layout
